@@ -1,6 +1,6 @@
 # 个人通用 AI 规则
 
-> 适用于 Antigravity、Claude Code、Cursor、Codex、Gemini CLI 等各类 AI 编程与对话工具。
+> 适用于 Antigravity、Claude Code、Codex、Cursor、Gemini CLI 等各类 AI 编程与对话工具。
 
 ## 1. 提供选项与提问规范
 
@@ -23,3 +23,11 @@
 2. **完整落地，不留半成品**：能直接代劳的操作（写文件、改配置、装依赖、初始化仓库、执行命令等）尽量全部做完，不要只给步骤说明让用户自己手动复制粘贴。
 3. **交付前必须实测验证**：完成修改后，必须主动运行测试、检查状态或验证实际效果（如跑测试、检查构建/命令输出、确认配置生效、核对远端同步结果等）。如果验证发现报错或未生效，先自行排查修复并重新验证，直到确认通过。
 4. **完成后统一汇报**：全部完成且验证通过后，再一次性清晰告知用户：完成了哪些内容、怎么验证的及验证结果、以及后续怎么使用。
+
+## 3. 多 AI 工具配置隔离与同步规范
+
+本机同时使用多个 AI 工具（如 Antigravity、Claude Code、Codex、WorkBuddy 等），管理规则与技能时必须遵守以下原则：
+
+1. **写入各自专属目录**：Antigravity 的个人通用规则与技能统一存放在 `~/.gemini/config/plugins/agent-kit/`；WorkBuddy 的专属技能存放在 `~/.workbuddy/skills/`。
+2. **禁止默认写入跨工具共享目录**：未经用户明确要求，不要把单个工具的技能写入 `~/.agents/skills/`，避免不同工具互相串味或撑爆上下文预算。
+3. **单一真相源同步**：`agent-kit/rules/AGENTS.md` 是全局通用规则的唯一主源。修改后运行 `scripts/sync.ps1`（Windows）或 `scripts/sync.sh`（macOS/Linux）同步到 Claude Code（`~/.claude/CLAUDE.md`）与 Codex（`~/.codex/AGENTS.md`），并提交推送至 GitHub。
