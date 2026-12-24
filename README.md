@@ -10,7 +10,8 @@ agent-kit/
 ├── rules/
 │   └── AGENTS.md                    # 通用个人规则（唯一真相源，纯 Markdown）
 ├── skills/
-│   └── sync-agent-kit/SKILL.md      # 三端同步与校验标准 Skill
+│   ├── sync-agent-kit/SKILL.md      # 三端同步与校验标准 Skill
+│   └── code-review-self/SKILL.md    # 复杂代码改前分析 + 10 项审查自检 + 诚实交付单 Skill
 ├── scripts/
 │   ├── sync.ps1                     # Windows 一键同步脚本（Claude Code + Codex）
 │   └── sync.sh                      # macOS / Linux 一键同步脚本
