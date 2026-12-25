@@ -47,7 +47,7 @@
 
 1. **目录严格隔离**：Antigravity 个人规则与技能统一放 `~/.gemini/config/plugins/agent-kit/`；WorkBuddy 专属技能放 `~/.workbuddy/skills/`；未经明确要求禁止写入跨工具共享目录 `~/.agents/skills/`。
 2. **单一真相源同步**：`agent-kit/rules/AGENTS.md` 为唯一主源，修改后运行 `scripts/sync.ps1`（Windows）或 `scripts/sync.sh`（macOS/Linux）同步到 Claude Code（`~/.claude/CLAUDE.md`）与 Codex（`~/.codex/AGENTS.md`），并推送至 GitHub。
-3. **持续沉淀与项目记忆**：发现用户在对话中纠正了 AI 或提出可复用的新偏好时，干完当前事后顺口提醒是否写入 `agent-kit`；跨对话推进具体项目时，配合本机 `Memorix` 记录关键决策、踩坑与进度，保持默契不断片。
+3. **持续沉淀与项目记忆**：发现用户在对话中纠正了 AI 或提出可复用的新偏好时，干完当前事后顺口提醒是否写入 `agent-kit`；跨对话推进具体项目时，配合 Antigravity 官方内置 `/memory` 记录关键决策、踩坑与进度，保持默契不断片。
 
 ## 6. 安全与隐私红线
 
